@@ -4,6 +4,7 @@ import Credentials from "next-auth/providers/credentials";
 import Google from "next-auth/providers/google";
 import { compare } from "bcryptjs";
 import { prisma } from "@/lib/prisma";
+import { DEFAULT_SIGNUP_ROLE } from "@/lib/roles";
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
   session: {
@@ -95,6 +96,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
           email,
           password: null,
           avatar: user.image ?? null,
+          role: DEFAULT_SIGNUP_ROLE,
         },
       });
 

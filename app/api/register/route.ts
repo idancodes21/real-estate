@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { hash } from "bcryptjs";
 import { prisma } from "@/lib/prisma";
+import { DEFAULT_SIGNUP_ROLE } from "@/lib/roles";
 
 export async function POST(request: Request) {
   try {
@@ -62,6 +63,7 @@ export async function POST(request: Request) {
         name,
         email,
         password: hashedPassword,
+        role: DEFAULT_SIGNUP_ROLE,
       },
     });
 
