@@ -30,7 +30,7 @@ export default function UnauthorizedPage() {
 
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
           <Link
-            href="/login"
+            href="/auth/login"
             className="inline-flex h-10 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
             <ArrowLeft className="mr-2 size-4" />

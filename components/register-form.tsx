@@ -64,7 +64,7 @@ export default function RegisterForm() {
       });
 
       if (result?.error) {
-        router.push("/login?registered=true");
+        router.push("/auth/login?registered=true");
         return;
       }
 
@@ -211,7 +211,7 @@ export default function RegisterForm() {
       <p className="mt-6 text-center text-xs text-muted-foreground">
         Already have an account?{" "}
         <Link
-          href="/login"
+          href="/auth/login"
           className="font-medium text-primary hover:underline"
         >
           Sign in

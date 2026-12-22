@@ -16,7 +16,7 @@ export default async function ProfilePage() {
     getLatestProperties(8),
   ]);
 
-  if (!user) redirect("/login");
+  if (!user) redirect("/auth/login");
 
   return (
     <div className="space-y-6">
